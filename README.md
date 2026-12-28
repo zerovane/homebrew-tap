@@ -5,8 +5,8 @@ Official Homebrew Tap for [gemini-gravity](https://github.com/zerovane/gemini-gr
 ## Install
 
 ```bash
-brew install zerovane/tap/gemini-gravity
-brew services start gemini-gravity
+brew tap zerovane/tap && (brew trust zerovane/tap 2>/dev/null || true)
+brew install zerovane/tap/gemini-gravity && brew services start gemini-gravity
 ```
 
 ## Upgrade
