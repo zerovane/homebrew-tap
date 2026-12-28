@@ -1,18 +1,18 @@
 class GeminiGravity < Formula
-  desc "Native Go host-bridge, persistent PTY pool, and MCP hub for Gemini on macOS"
+  desc "Codex-aligned Go host-bridge, Seatbelt PTY pool, and MCP hub for Gemini on macOS"
   homepage "https://zerovane.github.io/gemini-gravity/"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   depends_on :macos
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/zerovane/gemini-gravity/releases/download/v0.3.0/gemini-gravity-v0.3.0-darwin-arm64.tar.gz"
-      sha256 "50813cdedc7e802a626aedd49c04c37a017a7c32b7d4b6585e28f2b0743e4285"
+      url "https://github.com/zerovane/gemini-gravity/releases/download/v0.4.0/gemini-gravity-v0.4.0-darwin-arm64.tar.gz"
+      sha256 "0fd544e24b6eb2f6df3965da183ae99fa0b6feaf4c83cb1a58789101852f7ad9"
     else
-      url "https://github.com/zerovane/gemini-gravity/releases/download/v0.3.0/gemini-gravity-v0.3.0-darwin-amd64.tar.gz"
-      sha256 "5b2a5fd5262d7a47f5f8d253d70ccb75b8c99a7d5af3c8873f7d0a1d28f597f9"
+      url "https://github.com/zerovane/gemini-gravity/releases/download/v0.4.0/gemini-gravity-v0.4.0-darwin-amd64.tar.gz"
+      sha256 "5e4f27b120de77011ab807bb4628985c1e41475ec46bf339cb44df8454bf05e1"
     end
   end
 
